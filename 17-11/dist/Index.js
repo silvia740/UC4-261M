@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const Menu_1 = require("./Menu");
+const SistemaJornada_1 = require("./SistemaJornada");
+console.log("========================================");
+console.log("     O SENHOR DOS MERCADOS II");
+console.log("========================================");
+console.log("\nA Sociedade precisa salvar o Cupom Único!");
+console.log("Prepare-se para enfrentar as duas redes!");
+const jornada = new SistemaJornada_1.SistemaJornada();
+const menu = new Menu_1.Menu(jornada);
+menu.iniciar();
